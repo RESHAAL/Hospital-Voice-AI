@@ -21,3 +21,6 @@ Thumbs.db
 
 # ChromaDB generated database
 backend/chroma_db/
+
+# Local hospital database
+hospital.db

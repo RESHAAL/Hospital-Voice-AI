@@ -1,3 +1,4 @@
+from backend.app.database_routes import router as database_router
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
@@ -9,7 +10,7 @@ app = FastAPI(
     description="AI-powered hospital voice assistant",
     version="1.0.0"
 )
-
+app.include_router(database_router)
 
 class SearchRequest(BaseModel):
     query: str = Field(min_length=3, max_length=500)
