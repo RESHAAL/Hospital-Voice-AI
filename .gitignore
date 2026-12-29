@@ -29,3 +29,6 @@ hospital.db
 *.wav
 *.mp3
 voice_outputs/
+
+# Raw PCM test audio
+*.pcm

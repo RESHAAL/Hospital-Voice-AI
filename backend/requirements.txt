@@ -27,3 +27,5 @@ sentence-transformers
 deepgram-sdk
 httpx
 
+
+pydub
