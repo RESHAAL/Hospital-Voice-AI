@@ -24,3 +24,6 @@ litellm
 
 chromadb
 sentence-transformers
+deepgram-sdk
+httpx
+
