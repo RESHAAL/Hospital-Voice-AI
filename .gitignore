@@ -24,3 +24,8 @@ backend/chroma_db/
 
 # Local hospital database
 hospital.db
+
+# Voice test files and generated audio
+*.wav
+*.mp3
+voice_outputs/
